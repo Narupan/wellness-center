@@ -1,0 +1,5 @@
+{
+  "name": "RUN CLUB",
+  "description": "High-performance social fitness and marathon training platform with AI-powered location discovery.",
+  "requestFramePermissions": ["geolocation"]
+}
